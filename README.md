@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Bilal Sayed Mohamed 👋
+# Hi, I'm Ahmed Sayed Salah 👋
 
 ### Junior Full Stack .NET Developer
 *Passionate about building scalable and efficient software solutions*
