@@ -25,6 +25,7 @@
 ![](https://streak-stats.demolab.com/?user=ahmedsayedsalah&theme=shadow_green&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ahmedsayedsalah&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+---
 
 ## 📘 Education
 
