@@ -1,3 +1,16 @@
+<div align="center">
+
+# Hi, I'm Bilal Sayed Mohamed 👋
+
+### Junior Full Stack .NET Developer
+*Passionate about building scalable and efficient software solutions*
+
+---
+
+
+
+</div>
+
 # 💫 About Me:
 🎯 Dedicated to improving skills through hands-on projects and teamwork.<br>💡 Skilled in C#, ASP.NET Core, SQL Server, Angular, and more.<br>🌱 Currently exploring advanced .NET Core practices and Angular 17 for frontend development.<br>📚 Passionate about creating systems that solve real-world problems and improve user experiences.
 
