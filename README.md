@@ -37,4 +37,20 @@
 ---
 [![](https://komarev.com/ghpvc/?username=ahmedsayedsalah&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## 📘 Education
+
+* *Beni-Suef University*  
+  Bachelor’s in Computer Science and Artificial Intelligence  
+  GPA: *3.02 (83%)*  
+  Specialization: Information Systems  
+
+---
+
+## 🌐 Languages
+
+* *Arabic*: Native  
+* *English*: Very Good  
+
+---
