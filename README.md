@@ -23,17 +23,17 @@
 
 ## 📁 Highlighted Projects
 
-📁 **[Book Rental Management System](https://github.com/ahmedsayedsalah)** A comprehensive book rental platform with automated workflows, real-time rental tracking, background job scheduling with Hangfire, and WhatsApp/Email notifications.
+📁 **[Book Rental Management System](https://github.com/ahmedsayedsalah/Bookify.git)** A comprehensive book rental platform with automated workflows, real-time rental tracking, background job scheduling with Hangfire, and WhatsApp/Email notifications.
 ✨ *Technologies:* C#, ASP.NET Core MVC 8, EF Core, SQL Server, AutoMapper, Hangfire, Cloudinary, Serilog, Bootstrap, jQuery, JWT, RBAC.
 
-📁 **[Talabat Clone - E-Commerce Platform](https://github.com/ahmedsayedsalah)** A scalable full-stack e-commerce system featuring multi-database architecture (SQL Server & Redis), Stripe payment integration, JWT authentication, and a multi-step checkout wizard.
-✨ *Technologies:* .NET 8, ASP.NET Core API, Angular 19, TypeScript, EF Core, Redis, SQL Server, Stripe, RxJS.
+📁 **[Talabat System - Backend](https://github.com/ahmedsayedsalah/Talabat-Api)** & **[Frontend](https://github.com/ahmedsayedsalah/Talabat-Angular)** Online ordering platform integrating Stripe payments, Redis caching, and efficient data handling.
+✨ *Technologies:* .NET Core 8.0, Angular 17/19, TypeScript, EF Core, SQL Server, Redis, Stripe.
 
-📁 **[College System](https://github.com/ahmedsayedsalah)** A Web API for managing academic operations, student records, and course enrollments built with Clean Architecture, Soft-Delete Interceptor, and Policy-Based Authorization.
-✨ *Technologies:* .NET 7, C#, ASP.NET Core Web API, Clean Architecture, Repository Pattern, Unit of Work, EF Core, SQL Server, AutoMapper.
+📁 **[College System](https://github.com/ahmedsayedsalah/CollegeSystem.git)** A Web API for managing academic operations, student records, and course enrollments built with Clean Architecture, Soft-Delete Interceptor, and Policy-Based Authorization.
+✨ *Technologies:* .NET Core, C#, Entity Framework Core, SQL Server, Multi-layered Architecture, Dependency Injection, Repository Pattern, AutoMapper.
 
-📁 **[GameZone](https://github.com/ahmedsayedsalah)** A dynamic video game management web application supporting full CRUD operations, image uploading, interactive validation, and custom responsive themes.
-✨ *Technologies:* .NET Core MVC, C#, EF Core, SQL Server, LINQ, AJAX, Bootstrap, Select2.
+📁 **[GameZone](https://github.com/ahmedsayedsalah/GameZone.git)** Developed a video game management web application with ASP.NET Core MVC, featuring CRUD operations, image uploads, and validations using view models.
+✨ *Technologies:* .NET Core MVC 8, EF Core, SQL Server, HTML5, CSS3, JS, jQuery, LINQ, Select2, SweetAlert2.
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=ahmedsayedsalah&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
