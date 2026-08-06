@@ -35,10 +35,6 @@
 📁 **[GameZone](https://github.com/ahmedsayedsalah/GameZone.git)** Developed a video game management web application with ASP.NET Core MVC, featuring CRUD operations, image uploads, and validations using view models.
 ✨ *Technologies:* .NET Core MVC 8, EF Core, SQL Server, HTML5, CSS3, JS, jQuery, LINQ, Select2, SweetAlert2.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ahmedsayedsalah&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ahmedsayedsalah&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ahmedsayedsalah&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
 
@@ -46,7 +42,7 @@
 
 * *Beni-Suef University*  
   Bachelor’s in Computer Science and Artificial Intelligence  
-  GPA: *3.02 (83%)*  
+  GPA: *3.3 (86.8%)*  
   Specialization: Information Systems  
 
 ---
