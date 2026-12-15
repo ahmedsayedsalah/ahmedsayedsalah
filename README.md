@@ -20,7 +20,7 @@
 
 ## 📁 Highlighted Projects
 
-📁 **Talabat System** — [🔗 Live Demo](https://talabat-obf8k975.manus.space/) ([Backend Repo](https://github.com/ahmedsayedsalah/Talabat-Api) | [Frontend Repo](https://github.com/ahmedsayedsalah/Talabat-Angular))  
+📁 **Talabat System** — ([Backend Repo](https://github.com/ahmedsayedsalah/Talabat-Api) | [Frontend Repo](https://github.com/ahmedsayedsalah/Talabat-Angular))   [🔗 Live Demo](https://talabat-obf8k975.manus.space/) 
 Online ordering platform integrating Stripe payments, Redis caching, and efficient data handling.  
 ✨ *Technologies:* .NET Core, Angular 17/19, TypeScript, EF Core, SQL Server, Redis, Stripe.
 
