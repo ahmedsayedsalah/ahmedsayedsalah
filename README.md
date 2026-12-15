@@ -10,7 +10,7 @@
 </div>
 
 # 💫 About Me:
-🎯 Dedicated to improving skills through hands-on projects and teamwork.<br>💡 Skilled in C#, ASP.NET Core, SQL Server, Angular, and more.<br>🌱 Currently exploring advanced .NET Core practices and Angular 17 for frontend development.<br>📚 Passionate about creating systems that solve real-world problems and improve user experiences.
+🎯 Dedicated to improving skills through hands-on projects and teamwork.<br>💡 Skilled in C#, ASP.NET Core, SQL Server, Angular, and more.<br>🌱 Currently exploring advanced .NET Core practices and Angular for frontend development.<br>📚 Passionate about creating systems that solve real-world problems and improve user experiences.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-sayed-6220853a2?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aahm94008@gmail.com)
@@ -20,19 +20,19 @@
 
 ## 📁 Highlighted Projects
 
+📁 **Talabat System** — [🔗 Live Demo](https://talabat-obf8k975.manus.space/) ([Backend Repo](https://github.com/ahmedsayedsalah/Talabat-Api) | [Frontend Repo](https://github.com/ahmedsayedsalah/Talabat-Angular))  
+Online ordering platform integrating Stripe payments, Redis caching, and efficient data handling.  
+✨ *Technologies:* .NET Core, Angular 17/19, TypeScript, EF Core, SQL Server, Redis, Stripe.
+
 📁 **[Book Rental Management System](https://github.com/ahmedsayedsalah/Bookify.git)** — [🔗 Live Demo](https://bookrentals.runasp.net)  
 A comprehensive book rental platform with automated workflows, real-time rental tracking, background job scheduling with Hangfire, and WhatsApp/Email notifications.  
-✨ *Technologies:* C#, ASP.NET Core MVC 8, EF Core, SQL Server, AutoMapper, Hangfire, Cloudinary, Serilog, Bootstrap, jQuery, JWT, RBAC.
-
-📁 **[Talabat System](https://talabat-obf8k975.manus.space/)** — ([Backend Repo](https://github.com/ahmedsayedsalah/Talabat-Api) | [Frontend Repo](https://github.com/ahmedsayedsalah/Talabat-Angular))  
-Online ordering platform integrating Stripe payments, Redis caching, and efficient data handling.  
-✨ *Technologies:* .NET Core 8.0, Angular 17/19, TypeScript, EF Core, SQL Server, Redis, Stripe.
+✨ *Technologies:* C#, ASP.NET Core MVC, EF Core, SQL Server, AutoMapper, Hangfire, Cloudinary, Serilog, Bootstrap, jQuery, JWT, RBAC.
 
 📁 **[College System](https://github.com/ahmedsayedsalah/CollegeSystem.git)** A Web API for managing academic operations, student records, and course enrollments built with Clean Architecture, Soft-Delete Interceptor, and Policy-Based Authorization.  
 ✨ *Technologies:* .NET Core, C#, Entity Framework Core, SQL Server, Multi-layered Architecture, Dependency Injection, Repository Pattern, AutoMapper.
 
 📁 **[GameZone](https://github.com/ahmedsayedsalah/GameZone.git)** Developed a video game management web application with ASP.NET Core MVC, featuring CRUD operations, image uploads, and validations using view models.  
-✨ *Technologies:* .NET Core MVC 8, EF Core, SQL Server, HTML5, CSS3, JS, jQuery, LINQ, Select2, SweetAlert2.
+✨ *Technologies:* .NET Core MVC, EF Core, SQL Server, HTML5, CSS3, JS, jQuery, LINQ, Select2, SweetAlert2.
 
 ---
 
